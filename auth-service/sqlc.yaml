@@ -1,0 +1,12 @@
+version: "2"
+sql:
+  - schema: "db/schema"
+    queries: "db/queries"
+    engine: "mysql"
+    gen:
+      go:
+        package: "db"
+        out: "db/sqlc"
+        emit_json_tags: true
+        emit_prepared_queries: false #  for high RPS/pgbouncer
+        emit_interface: true #  for testing

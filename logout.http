@@ -1,0 +1,8 @@
+##Logout
+POST http://localhost:2000/logout
+Content-Type: application/json
+
+{
+    "jti": "MjAyNjAyMDUxMDM2MDVDQ0NLS0tLUw",
+    "exp": 1710000000
+}

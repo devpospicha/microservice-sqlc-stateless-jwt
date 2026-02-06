@@ -1,0 +1,16 @@
+server:
+  port: "6100"
+  env: "development"
+
+db:
+  driver: "mysql" #pgx ,mysql
+  #pgsql source: "postgresql://postgres:password@localhost:5432/auth_db?sslmode=disable"
+  source: "root:123456@tcp(localhost:3306)/op_db?parseTime=true" #mysql
+redis:
+  addr: "localhost:6379"
+  pass: "123456"
+  db: 0
+
+jwt:
+  secret: "uhbi49y823ry78923ijrgu803289u3ui23"
+  expiry_hour: 24
